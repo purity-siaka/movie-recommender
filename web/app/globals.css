@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --background: #10100f;
+  --foreground: #f4f0e9;
+  --muted: #9c9b95;
+  --accent: #d4f36a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--background);
+}
+
+.hero-grid {
+  background-image: linear-gradient(90deg, rgba(16, 16, 15, 0.96) 0%, rgba(16, 16, 15, 0.8) 44%, rgba(16, 16, 15, 0.22) 100%), linear-gradient(0deg, #10100f 0%, transparent 36%), url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2200&q=90");
+  background-position: center, center, center 48%;
+  background-size: cover;
+}
+
+.poster-image {
+  transition: transform 450ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.movie-card:hover .poster-image {
+  transform: scale(1.055);
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .hero-grid {
+    background-image: linear-gradient(90deg, rgba(16, 16, 15, 0.92), rgba(16, 16, 15, 0.57)), linear-gradient(0deg, #10100f 0%, transparent 55%), url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85");
+    background-position: center, center, 58% center;
+  }
+}
