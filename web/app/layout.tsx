@@ -3,8 +3,8 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "FrameFinder — Find your next favorite",
-  description: "A thoughtful movie guide for your next great watch.",
+  title: "Mikasa Movies — Find your next favorite",
+  description: "Discover your next great watch with Mikasa Movies by Mikasa Labs.",
 };
 
 export default function RootLayout({

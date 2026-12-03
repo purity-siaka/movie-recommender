@@ -1,4 +1,4 @@
-# FrameFinder
+# Mikasa Movies
 
 A full-stack movie discovery and recommendation service built with Go, PostgreSQL, GORM, Next.js, TypeScript, and Tailwind CSS.
 

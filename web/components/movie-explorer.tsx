@@ -3,7 +3,6 @@
 import {
   ArrowDownWideNarrow,
   ArrowRight,
-  Clapperboard,
   Compass,
   Film,
   Heart,
@@ -13,6 +12,7 @@ import {
   Star,
   X,
 } from "lucide-react";
+import Image from "next/image";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { getGenres, getMovies, getRecommendations } from "@/lib/api";
 import type { Genre, Movie } from "@/types/movie";
@@ -75,13 +75,11 @@ export function MovieExplorer() {
   return (
     <main className="min-h-screen overflow-hidden bg-ink text-paper">
       <header className="relative z-10 mx-auto flex max-w-[1440px] items-center justify-between px-5 py-5 sm:px-8 lg:px-14">
-        <a href="#" className="flex items-center gap-2.5" aria-label="FrameFinder home">
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-lime text-ink">
-            <Clapperboard size={18} strokeWidth={2.5} />
-          </span>
-          <span className="text-[19px] font-black tracking-[-0.06em]">FrameFinder</span>
+        <a href="#" className="flex items-center gap-2.5" aria-label="Mikasa Movies home">
+          <Image src="/mikasa-labs-mark.png" alt="" width={49} height={36} className="h-[30px] w-[41px] shrink-0 rounded-sm sm:h-9 sm:w-[49px]" />
+          <span className="whitespace-nowrap text-[16px] font-black tracking-[-0.06em] sm:text-[19px]">Mikasa Movies</span>
           <span className="ml-1 hidden border-l border-white/15 pl-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/45 sm:block">
-            The movie guide
+            By Mikasa Labs
           </span>
         </a>
         <div className="flex items-center gap-3">
@@ -241,9 +239,9 @@ export function MovieExplorer() {
 
       <footer className="border-t border-white/[0.08]">
         <div className="mx-auto flex max-w-[1440px] flex-col gap-3 px-5 py-7 text-[10px] text-white/40 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-14">
-          <a href="#" className="flex items-center gap-2 font-bold tracking-tight text-white/70"><Clapperboard size={14} className="text-lime" /> FrameFinder</a>
-          <p>Less scrolling. More stories. Made for your next movie night.</p>
-          <p>© {new Date().getFullYear()} FrameFinder</p>
+          <a href="#" className="flex items-center gap-2 font-bold tracking-tight text-white/70"><Image src="/mikasa-labs-mark.png" alt="" width={21} height={16} /> Mikasa Movies</a>
+          <p>Less scrolling. More stories. A Mikasa Labs original.</p>
+          <p>© {new Date().getFullYear()} Mikasa Movies</p>
         </div>
       </footer>
     </main>
